@@ -1,0 +1,137 @@
+
+
+{
+  "navItems": [
+    { "name": "Home", "href": "/" },
+    { "name": "Our Portfolio", "href": "/portfolio" },
+    { "name": "Blog", "href": "/blog" }
+  ],
+  "dropdownItems": [
+    { "name": "SEO", "href": "#" },
+    { "name": "Social Media Marketing", "href": "#" },
+    { "name": "Web Development", "href": "#" },
+    { "name": "Branding", "href": "#" },
+    { "name": "Video Editing", "href": "#" },
+    { "name": "Event Planning", "href": "#" }
+  ],
+  "plans": [
+    {
+      "title": "Standard",
+      "line1": 
+        "Static responsive website",
+       
+      "line2": 
+       "Video marketing",
+      "line3": 
+     "Keywords research",
+      "line4": 
+      "Facebook campaign",
+       
+      "line5": 
+      "eCommerce solution",
+       
+      "line6": 
+       "Google adword",
+       
+      
+      "links": "Purchase Now →" 
+    },
+    {
+      "title": "Professoinal",
+      "line1": 
+        "Static responsive website",
+       
+      "line2": 
+       "Video marketing",
+      "line3": 
+     "Keywords research",
+      "line4": 
+      "Facebook campaign",
+       
+      "line5": 
+      "eCommerce solution",
+       
+      "line6": 
+       "Google adword",
+       
+      
+      "links": "Purchase Now →" 
+    },
+    {
+      "title": "Ultimate",
+      "line1": 
+        "Static responsive website",
+       
+      "line2": 
+       "Video marketing",
+      "line3": 
+     "Keywords research",
+      "line4": 
+      "Facebook campaign",
+       
+      "line5": 
+      "eCommerce solution",
+       
+      "line6": 
+       "Google adword",
+       
+      
+      "links": "Purchase Now →" 
+    }
+    
+    
+  ]
+  ,"services": [
+    { "name": "SEO" },
+    { "name": "Branding" },
+    { "name": "Video Editing" },
+    { "name": "Event Planning" },
+    { "name": "Social Media Marketing" },
+    { "name": "Web Development Services" }
+  ],
+  "blogs": [
+    {
+      "title": "How Core Web Vitals Impact Your Digital Marketing Efforts",
+      "href": "/blog/core-web-vitals"
+    },
+    {
+      "title": "What Is SEO and How Does It Work in 2025?",
+      "href": "/blog/seo-2025"
+    },
+    {
+      "title": "Common On-Page SEO Mistakes to Avoid in 2025",
+      "href": "/blog/on-page-seo-mistakes"
+    },
+    {
+      "title": "Social Media Marketing Mistakes to Avoid in 2025",
+      "href": "/blog/social-media-mistakes"
+    }
+  ],
+  "socials": [
+    {
+      "name": "Facebook",
+      "href": "https://facebook.com/markonify"
+    },
+    {
+      "name": "Instagram",
+      "href": "https://instagram.com/markonify"
+    },
+    {
+      "name": "LinkedIn",
+      "href": "https://linkedin.com/company/markonify"
+    },
+    {
+      "name": "Pinterest",
+      "href": "https://pinterest.com/markonify"
+    }
+  ],
+  "stats": [
+    { "number": 10, "label": "Services" },
+    { "number": 25, "label": "Happy Clients" },
+    { "number": 20, "label": "Project completed" },
+    { "number": 30, "label": "Team members" }
+  ]
+  
+ 
+
+}
